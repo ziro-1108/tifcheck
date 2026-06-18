@@ -1,4 +1,5 @@
-const { createApp, computed, ref } = Vue;
+import { createApp, computed, ref } from "vue/dist/vue.esm-bundler.js";
+import "./styles.css";
 
 const icons = {
   dashboard:
